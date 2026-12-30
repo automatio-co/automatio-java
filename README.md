@@ -2,21 +2,17 @@
 
 A small client for the [Automatio](https://automatio.ai) API: give an AI agent a task and get its result, search the web, read a page, take a screenshot. It also has tools for [LangChain4j](https://docs.langchain4j.dev).
 
-Java 17 or newer. With Maven, from [JitPack](https://jitpack.io/#automatio-co/automatio-java):
+Java 17 or newer. With Maven, from [Maven Central](https://central.sonatype.com/artifact/io.github.automatio-co/automatio):
 
 ```xml
-<repositories>
-  <repository><id>jitpack.io</id><url>https://jitpack.io</url></repository>
-</repositories>
-
 <dependency>
-  <groupId>com.github.automatio-co</groupId>
-  <artifactId>automatio-java</artifactId>
+  <groupId>io.github.automatio-co</groupId>
+  <artifactId>automatio</artifactId>
   <version>0.1.0</version>
 </dependency>
 ```
 
-With Gradle: `maven { url = uri("https://jitpack.io") }` in the repositories and `implementation("com.github.automatio-co:automatio-java:0.1.0")`.
+With Gradle: `implementation("io.github.automatio-co:automatio:0.1.0")`.
 
 Create an API key at [automatio.ai/integrations](https://automatio.ai/integrations?tab=api-keys) and set it as `AUTOMATIO_API_KEY`. For tasks, switch on agent runs for the key.
 
